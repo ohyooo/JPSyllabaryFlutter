@@ -15,7 +15,7 @@
 
 - Flutter 3.44 或更高版本
 - Dart 3.12 或更高版本
-- JDK 21（Android 构建使用 Gradle 9.6.1、Android Gradle Plugin 9.3.1）
+- JDK 25（Android 构建使用 Gradle 9.9.2、Android Gradle Plugin 9.5.3）
 - Android SDK 37、NDK 29.0.14206865（构建 Android 时）
 - 目标平台对应的开发环境（例如 Android Studio/Android SDK、Xcode 或 Visual Studio）
 

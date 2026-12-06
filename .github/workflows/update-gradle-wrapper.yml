@@ -31,8 +31,17 @@ jobs:
           java-package: jdk
           cache: 'gradle'
 
-      - name: List files
-        run: ls -ahl
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2.23.0
+        with:
+          channel: stable
+          cache: true
+
+      - name: Prepare the Android Gradle project
+        shell: bash
+        run: |
+          flutter pub get
+          printf 'sdk.dir=%s\nflutter.sdk=%s\n' "${ANDROID_HOME:?}" "${FLUTTER_ROOT:?}" > android/local.properties
 
       - name: Update Gradle Wrapper
         uses: gradle-update/update-gradle-wrapper-action@main

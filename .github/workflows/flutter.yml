@@ -82,7 +82,7 @@ jobs:
         uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
-          java-version: "21"
+          java-version: "25"
           cache: gradle
 
       - name: Install Linux build dependencies
@@ -97,6 +97,11 @@ jobs:
         with:
           channel: stable
           cache: true
+
+      - name: Select the Android build JDK
+        if: matrix.platform == 'android'
+        shell: bash
+        run: flutter config --jdk-dir "$JAVA_HOME"
 
       - name: Install dependencies
         run: flutter pub get
