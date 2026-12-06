@@ -13,7 +13,7 @@
 
 ## 环境要求
 
-- Flutter 3.44 或更高版本
+- Flutter 3.44 或更高版本（CI 暂固定 3.47.8，待迁移 Flutter 3.50 的 Material 导入）
 - Dart 3.12 或更高版本
 - JDK 25（Android 构建使用 Gradle 9.9.2、Android Gradle Plugin 9.5.3）
 - Android SDK 37、NDK 29.0.14206865（构建 Android 时）
